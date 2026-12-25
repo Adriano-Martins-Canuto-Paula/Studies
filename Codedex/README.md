@@ -1,43 +1,43 @@
-#  Codedex — Cursos e Estudos
+# Codédex — Courses and Studies
 
-Este repositório reúne meus estudos e projetos desenvolvidos durante os cursos realizados na **Codedex**, com foco em programação e inteligência artificial.
+This repository gathers my studies and projects developed during the courses taken on **Codédex**, focusing on programming and artificial intelligence.
 
-O objetivo é documentar meu aprendizado, registrar exercícios, anotações e códigos práticos, além de acompanhar minha evolução técnica ao longo do tempo.
-
----
-
-##  Cursos em andamento / concluídos
-
-###  GenAI (Generative AI)
-Curso focado em **Inteligência Artificial Generativa**, abordando conceitos fundamentais e aplicações práticas.
-
-**Tópicos estudados:**
-- Fundamentos de IA Generativa  
-- Modelos de linguagem (LLMs)  
-- Prompt Engineering  
-- Uso prático de IA em aplicações  
-- Boas práticas e limitações de modelos generativos 
-- Expandindo o uso com diversas bibliotecas 
-
- *Objetivo:* compreender como funcionam as IAs generativas e como aplicá-las de forma eficiente em projetos reais.
+The goal is to document my learning journey, log exercises, notes, and practical code, as well as track my technical progress over time.
 
 ---
 
-###  Python
-Curso voltado para a base sólida em **Python**, linguagem amplamente utilizada em desenvolvimento, automação, ciência de dados e IA.
+## Ongoing / Completed Courses
 
-**Tópicos estudados:**
-- Sintaxe básica do Python  
-- Variáveis, tipos de dados e operadores  
-- Estruturas de decisão e repetição  
-- Funções  
-- Listas, tuplas e dicionários  
-- Lógica de programação  
-- Resolução de problemas e exercícios práticos  
+### GenAI (Generative AI)
+Course focused on **Generative Artificial Intelligence**, covering fundamental concepts and practical applications.
 
- *Objetivo:* desenvolver lógica de programação e domínio da linguagem Python para aplicações futuras em IA e algoritmos.
+**Topics Covered:**
+- Generative AI fundamentals
+- Large Language Models (LLMs)
+- Prompt Engineering
+- Practical use of AI in applications
+- Best practices and limitations of generative models
+- Expanding usage with various libraries
 
-## Observação
-Este repositório está em constante atualização conforme avanço nos cursos e adiciono novos conteúdos.
+*Objective:* Understand how generative AI works and how to apply it efficiently in real-world projects.
+
+---
+
+### Python
+Course aimed at building a solid foundation in **Python**, a language widely used in software development, automation, data science, and AI.
+
+**Topics Covered:**
+- Basic Python syntax
+- Variables, data types, and operators
+- Conditional and loop structures
+- Functions
+- Lists, tuples, and dictionaries
+- Programming logic
+- Problem-solving and practical exercises
+
+*Objective:* Develop programming logic and proficiency in Python for future applications in AI and algorithms.
+
+## Note
+This repository is continuously updated as I progress through the courses and add new content.
 
 ---
